@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:39:37+09:00",
+ "updated": "2026-12-03T22:23:14+09:00",
  "sources": {
   "jgrants": {
    "ok": true,
@@ -19,42 +19,10 @@
   "jnet21": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-03T01:39:37+09:00"
+   "at": "2026-12-03T22:23:14+09:00"
   }
  },
  "items": [
-  {
-   "id": "jgrants:a0WfQ0000047V4oUAE",
-   "source": "jgrants",
-   "level": "国",
-   "title": "「ナトリウムイオン電池に関する技術（特許）動向調査」の公募",
-   "org": "P26002_革新型蓄電池技術開発・高度解析事業",
-   "max_amount": null,
-   "rate": "",
-   "start": "2026-11-20T01:00:00.000Z",
-   "end": "2026-12-03T03:00:00.000Z",
-   "published": null,
-   "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000047V4oUAE",
-   "note": "従業員数の制約なし",
-   "first_seen": "2026-11-20T11:09:42+09:00",
-   "checked": "2026-12-03T01:39:37+09:00"
-  },
-  {
-   "id": "jgrants:a0WJ200000CDbyjMAD",
-   "source": "jgrants",
-   "level": "国",
-   "title": "令和８年度ゼロエミッション船等の導入支援事業",
-   "org": "脱炭素成長型経済構造移行推進対策費補助金（ゼロエミッション船等の導入支援事業）",
-   "max_amount": null,
-   "rate": "",
-   "start": "2026-08-24T05:00:00.000Z",
-   "end": "2026-12-03T03:00:00.000Z",
-   "published": null,
-   "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbyjMAD",
-   "note": "従業員数の制約なし",
-   "first_seen": "2026-10-17T00:56:12+09:00",
-   "checked": "2026-12-03T01:39:37+09:00"
-  },
   {
    "id": "jgrants:a0WJ200000CDe82MAD",
    "source": "jgrants",
