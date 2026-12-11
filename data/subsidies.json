@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:17:15+09:00",
+ "updated": "2026-12-11T12:25:49+09:00",
  "sources": {
   "jgrants": {
    "ok": true,
@@ -19,58 +19,10 @@
   "jnet21": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-10T18:17:15+09:00"
+   "at": "2026-12-11T12:25:49+09:00"
   }
  },
  "items": [
-  {
-   "id": "jgrants:a0WfQ000003zgNCUAY",
-   "source": "jgrants",
-   "level": "国",
-   "title": "【事前着手】令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業（事業Ⅰ/鉄鋼）",
-   "org": "令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業",
-   "max_amount": null,
-   "rate": "",
-   "start": "2026-11-09T03:00:00.000Z",
-   "end": "2026-12-11T03:00:00.000Z",
-   "published": null,
-   "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003zgNCUAY",
-   "note": "従業員数の制約なし",
-   "first_seen": "2026-11-10T12:19:31+09:00",
-   "checked": "2026-12-10T18:17:15+09:00"
-  },
-  {
-   "id": "jgrants:a0WfQ000003znYLUAY",
-   "source": "jgrants",
-   "level": "国",
-   "title": "令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業（事業Ⅰ/鉄鋼）",
-   "org": "令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業",
-   "max_amount": null,
-   "rate": "",
-   "start": "2026-11-09T03:00:00.000Z",
-   "end": "2026-12-11T03:00:00.000Z",
-   "published": null,
-   "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003znYLUAY",
-   "note": "従業員数の制約なし",
-   "first_seen": "2026-11-10T12:19:31+09:00",
-   "checked": "2026-12-10T18:17:15+09:00"
-  },
-  {
-   "id": "jgrants:a0WfQ0000049swXUAQ",
-   "source": "jgrants",
-   "level": "国",
-   "title": "令和７年度補正「次世代革新炉の開発・建設に向けた技術開発・サプライチェーン構築支援事業補助金」【三次公募】",
-   "org": "次世代革新炉の開発・建設に向けた技術開発・サプライチェーン構築支援事業",
-   "max_amount": 2700000000,
-   "rate": "",
-   "start": "2026-11-11T03:00:00.000Z",
-   "end": "2026-12-11T03:00:00.000Z",
-   "published": null,
-   "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000049swXUAQ",
-   "note": "従業員数の制約なし",
-   "first_seen": "2026-11-12T11:10:16+09:00",
-   "checked": "2026-12-10T18:17:15+09:00"
-  },
   {
    "id": "jgrants:a0WfQ000003dVevUAE",
    "source": "jgrants",
