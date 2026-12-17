@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:44:19+09:00",
+ "updated": "2026-12-17T18:47:49+09:00",
  "sources": {
   "jgrants": {
    "ok": true,
@@ -18,8 +18,8 @@
   },
   "jnet21": {
    "ok": true,
-   "count": 0,
-   "at": "2026-12-17T10:44:19+09:00"
+   "count": 1,
+   "at": "2026-12-17T18:47:49+09:00"
   }
  },
  "items": [
@@ -1430,6 +1430,22 @@
    "note": "",
    "first_seen": "2026-11-25T02:43:24+09:00",
    "checked": "2026-11-25T13:01:47+09:00"
+  },
+  {
+   "id": "jnet21:https://j-net21.smrj.go.jp/snavi/articles/198532",
+   "source": "jnet21",
+   "level": "その他",
+   "title": "【札幌市】補助金・助成金：「札幌市賃上げ応援補助金」",
+   "org": "札幌市",
+   "max_amount": null,
+   "rate": "",
+   "start": null,
+   "end": null,
+   "published": "2026-12-17T18:30:00+09:00",
+   "url": "https://j-net21.smrj.go.jp/snavi/articles/198532",
+   "note": "",
+   "first_seen": "2026-12-17T18:47:49+09:00",
+   "checked": "2026-12-17T18:47:49+09:00"
   },
   {
    "id": "jnet21:https://j-net21.smrj.go.jp/snavi/articles/196780",
