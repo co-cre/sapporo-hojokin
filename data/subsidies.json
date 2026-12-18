@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:19:21+09:00",
+ "updated": "2026-12-18T15:34:18+09:00",
  "sources": {
   "jgrants": {
    "ok": true,
@@ -19,26 +19,10 @@
   "jnet21": {
    "ok": true,
    "count": 1,
-   "at": "2026-12-18T09:19:21+09:00"
+   "at": "2026-12-18T15:34:18+09:00"
   }
  },
  "items": [
-  {
-   "id": "jgrants:a0WJ200000CDYC7MAP",
-   "source": "jgrants",
-   "level": "国",
-   "title": "【令和８年度】ＰＣＢ汚染変圧器高効率化補助金",
-   "org": "令和８年度ＰＣＢ汚染変圧器高効率化補助金",
-   "max_amount": 1000000,
-   "rate": "",
-   "start": "2026-05-11T01:00:00.000Z",
-   "end": "2026-12-18T06:00:00.000Z",
-   "published": null,
-   "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYC7MAP",
-   "note": "従業員数の制約なし",
-   "first_seen": "2026-10-17T00:56:12+09:00",
-   "checked": "2026-12-18T09:19:21+09:00"
-  },
   {
    "id": "jgrants:a0WJ200000CDYBxMAP",
    "source": "jgrants",
@@ -1445,7 +1429,7 @@
    "url": "https://j-net21.smrj.go.jp/snavi/articles/198532",
    "note": "",
    "first_seen": "2026-12-17T18:47:49+09:00",
-   "checked": "2026-12-18T09:19:21+09:00"
+   "checked": "2026-12-18T15:34:18+09:00"
   },
   {
    "id": "jnet21:https://j-net21.smrj.go.jp/snavi/articles/196780",
