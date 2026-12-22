@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:52:17+09:00",
+ "updated": "2026-12-23T01:44:40+09:00",
  "sources": {
   "jgrants": {
    "ok": true,
@@ -18,8 +18,8 @@
   },
   "jnet21": {
    "ok": true,
-   "count": 0,
-   "at": "2026-12-22T17:52:17+09:00"
+   "count": 2,
+   "at": "2026-12-23T01:44:40+09:00"
   }
  },
  "items": [
@@ -1286,6 +1286,38 @@
    "note": "従業員数の制約なし",
    "first_seen": "2026-11-11T10:07:28+09:00",
    "checked": "2026-12-22T11:36:07+09:00"
+  },
+  {
+   "id": "jnet21:https://j-net21.smrj.go.jp/snavi/articles/198864",
+   "source": "jnet21",
+   "level": "その他",
+   "title": "【北海道】税制：「北海道GX推進税制について」",
+   "org": "北海道",
+   "max_amount": null,
+   "rate": "",
+   "start": null,
+   "end": null,
+   "published": "2026-12-22T18:30:00+09:00",
+   "url": "https://j-net21.smrj.go.jp/snavi/articles/198864",
+   "note": "",
+   "first_seen": "2026-12-23T01:44:40+09:00",
+   "checked": "2026-12-23T01:44:40+09:00"
+  },
+  {
+   "id": "jnet21:https://j-net21.smrj.go.jp/snavi/articles/198920",
+   "source": "jnet21",
+   "level": "その他",
+   "title": "【北海道】補助金・助成金：「医療機関・社会福祉施設冬季緊急支援金（保護施設等）について」",
+   "org": "北海道",
+   "max_amount": null,
+   "rate": "",
+   "start": null,
+   "end": null,
+   "published": "2026-12-22T18:30:00+09:00",
+   "url": "https://j-net21.smrj.go.jp/snavi/articles/198920",
+   "note": "",
+   "first_seen": "2026-12-23T01:44:40+09:00",
+   "checked": "2026-12-23T01:44:40+09:00"
   },
   {
    "id": "jnet21:https://j-net21.smrj.go.jp/snavi/articles/195269",
