@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:36:07+09:00",
+ "updated": "2026-12-22T17:52:17+09:00",
  "sources": {
   "jgrants": {
    "ok": true,
@@ -19,26 +19,10 @@
   "jnet21": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-22T11:36:07+09:00"
+   "at": "2026-12-22T17:52:17+09:00"
   }
  },
  "items": [
-  {
-   "id": "jgrants:a0WfQ0000043Od4UAE",
-   "source": "jgrants",
-   "level": "国",
-   "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（b-2：人材育成）の追加公募",
-   "org": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
-   "max_amount": null,
-   "rate": "",
-   "start": "2026-11-20T01:00:00.000Z",
-   "end": "2026-12-22T03:00:00.000Z",
-   "published": null,
-   "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000043Od4UAE",
-   "note": "従業員数の制約なし",
-   "first_seen": "2026-11-20T11:09:42+09:00",
-   "checked": "2026-12-22T11:36:07+09:00"
-  },
   {
    "id": "jgrants:a0WfQ000003cAFxUAM",
    "source": "jgrants",
