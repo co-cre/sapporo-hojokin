@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:15:01+09:00",
+ "updated": "2026-12-24T19:20:22+09:00",
  "sources": {
   "jgrants": {
    "ok": true,
@@ -18,8 +18,8 @@
   },
   "jnet21": {
    "ok": true,
-   "count": 0,
-   "at": "2026-12-24T10:15:01+09:00"
+   "count": 1,
+   "at": "2026-12-24T19:20:22+09:00"
   }
  },
  "items": [
@@ -1318,6 +1318,22 @@
    "note": "",
    "first_seen": "2026-12-04T19:35:28+09:00",
    "checked": "2026-12-07T11:22:00+09:00"
+  },
+  {
+   "id": "jnet21:https://j-net21.smrj.go.jp/snavi/articles/199126",
+   "source": "jnet21",
+   "level": "その他",
+   "title": "【札幌市】補助金・助成金：「さっぽろ新規創業促進補助金」",
+   "org": "札幌市",
+   "max_amount": null,
+   "rate": "",
+   "start": null,
+   "end": null,
+   "published": "2026-12-24T18:30:00+09:00",
+   "url": "https://j-net21.smrj.go.jp/snavi/articles/199126",
+   "note": "",
+   "first_seen": "2026-12-24T19:20:22+09:00",
+   "checked": "2026-12-24T19:20:22+09:00"
   },
   {
    "id": "jnet21:https://j-net21.smrj.go.jp/snavi/articles/196777",
