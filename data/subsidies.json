@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:20:22+09:00",
+ "updated": "2026-12-25T02:43:27+09:00",
  "sources": {
   "jgrants": {
    "ok": true,
@@ -19,26 +19,10 @@
   "jnet21": {
    "ok": true,
    "count": 1,
-   "at": "2026-12-24T19:20:22+09:00"
+   "at": "2026-12-25T02:43:27+09:00"
   }
  },
  "items": [
-  {
-   "id": "jgrants:a0WJ200000CDa1bMAD",
-   "source": "jgrants",
-   "level": "国",
-   "title": "令和８年度 脱炭素成長型経済構造移行推進対策費補助金 （業務用建築物の脱炭素改修加速化事業）",
-   "org": "脱炭素成長型経済構造移行推進対策費補助金（業務用建築物の脱炭素改修加速化事業）",
-   "max_amount": 1000000000,
-   "rate": "",
-   "start": "2026-06-04T01:00:00.000Z",
-   "end": "2026-12-24T14:59:00.000Z",
-   "published": null,
-   "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDa1bMAD",
-   "note": "従業員数の制約なし",
-   "first_seen": "2026-10-17T00:56:12+09:00",
-   "checked": "2026-12-24T10:15:01+09:00"
-  },
   {
    "id": "jgrants:a0WJ200000CDY2TMAX",
    "source": "jgrants",
@@ -1333,7 +1317,7 @@
    "url": "https://j-net21.smrj.go.jp/snavi/articles/199126",
    "note": "",
    "first_seen": "2026-12-24T19:20:22+09:00",
-   "checked": "2026-12-24T19:20:22+09:00"
+   "checked": "2026-12-25T02:43:27+09:00"
   },
   {
    "id": "jnet21:https://j-net21.smrj.go.jp/snavi/articles/196777",
