@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:10:22+09:00",
+ "updated": "2026-12-25T19:29:28+09:00",
  "sources": {
   "jgrants": {
    "ok": true,
@@ -19,7 +19,7 @@
   "jnet21": {
    "ok": true,
    "count": 1,
-   "at": "2026-12-25T10:10:22+09:00"
+   "at": "2026-12-25T19:29:28+09:00"
   }
  },
  "items": [
@@ -1254,6 +1254,22 @@
    "note": "",
    "first_seen": "2026-12-23T01:44:40+09:00",
    "checked": "2026-12-23T10:09:12+09:00"
+  },
+  {
+   "id": "jnet21:https://j-net21.smrj.go.jp/snavi/articles/199093",
+   "source": "jnet21",
+   "level": "その他",
+   "title": "【北海道】補助金・助成金：「北海道リサイクル製品認定支援事業費補助事業」",
+   "org": "北海道",
+   "max_amount": null,
+   "rate": "",
+   "start": null,
+   "end": null,
+   "published": "2026-12-25T18:30:00+09:00",
+   "url": "https://j-net21.smrj.go.jp/snavi/articles/199093",
+   "note": "",
+   "first_seen": "2026-12-25T19:29:28+09:00",
+   "checked": "2026-12-25T19:29:28+09:00"
   },
   {
    "id": "jnet21:https://j-net21.smrj.go.jp/snavi/articles/198920",
