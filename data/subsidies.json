@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:47:09+09:00",
+ "updated": "2026-12-29T10:52:59+09:00",
  "sources": {
   "jgrants": {
    "ok": true,
@@ -19,7 +19,7 @@
   "jnet21": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-29T02:47:09+09:00"
+   "at": "2026-12-29T10:52:59+09:00"
   }
  },
  "items": [
@@ -1349,22 +1349,6 @@
    "url": "https://www.pref.hokkaido.lg.jp/kz/csk/243189.html",
    "note": "",
    "first_seen": "2026-12-16T18:28:00+09:00",
-   "checked": "2026-12-28T09:47:43+09:00"
-  },
-  {
-   "id": "hokkaido:/kz/csk/272793.html",
-   "source": "hokkaido",
-   "level": "道",
-   "title": "特別高圧電力利用事業者緊急支援事業（令和8年7月～9月利用分）",
-   "org": "北海道 経済部地域経済局中小企業課",
-   "max_amount": null,
-   "rate": "",
-   "start": null,
-   "end": null,
-   "published": null,
-   "url": "https://www.pref.hokkaido.lg.jp/kz/csk/272793.html",
-   "note": "",
-   "first_seen": "2026-10-30T09:41:53+09:00",
    "checked": "2026-12-28T09:47:43+09:00"
   }
  ]
