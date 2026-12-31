@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-30T10:48:31+09:00",
+ "updated": "2026-12-31T10:33:21+09:00",
  "sources": {
   "jgrants": {
    "ok": false,
    "count": 75,
    "at": "2026-12-28T09:47:43+09:00",
    "error": "取得失敗: https://api.jgrants-portal.go.jp/exp/v1/public/subsidies?keyword=%E8%A3%9C%E5%8A%A9&sort=acceptance_end_datetime&order=ASC&acceptance=1&target_area_search=%E5%8C%97%E6%B5%B7%E9%81%93: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
-   "failed_at": "2026-12-30T10:48:31+09:00"
+   "failed_at": "2026-12-31T10:33:21+09:00"
   },
   "sapporo": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-30T10:48:31+09:00"
+   "at": "2026-12-31T10:33:21+09:00"
   },
   "hokkaido": {
    "ok": true,
    "count": 2,
-   "at": "2026-12-30T10:48:31+09:00"
+   "at": "2026-12-31T10:33:21+09:00"
   },
   "jnet21": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-30T10:48:31+09:00"
+   "at": "2026-12-31T10:33:21+09:00"
   }
  },
  "items": [
@@ -1351,7 +1351,7 @@
    "url": "https://www.pref.hokkaido.lg.jp/kz/csk/243189.html",
    "note": "",
    "first_seen": "2026-12-16T18:28:00+09:00",
-   "checked": "2026-12-30T10:48:31+09:00"
+   "checked": "2026-12-31T10:33:21+09:00"
   },
   {
    "id": "hokkaido:/kz/csk/272793.html",
@@ -1367,7 +1367,7 @@
    "url": "https://www.pref.hokkaido.lg.jp/kz/csk/272793.html",
    "note": "",
    "first_seen": "2026-12-29T12:32:12+09:00",
-   "checked": "2026-12-30T10:48:31+09:00"
+   "checked": "2026-12-31T10:33:21+09:00"
   }
  ]
 }
