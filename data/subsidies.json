@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:33:21+09:00",
+ "updated": "2027-01-01T03:44:10+09:00",
  "sources": {
   "jgrants": {
    "ok": false,
@@ -21,58 +21,10 @@
   "jnet21": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-31T10:33:21+09:00"
+   "at": "2027-01-01T03:44:10+09:00"
   }
  },
  "items": [
-  {
-   "id": "jgrants:a0WJ200000CDZ2OMAX",
-   "source": "jgrants",
-   "level": "国",
-   "title": "令和8年度　建築GX・DX推進事業",
-   "org": "住宅・建築物カーボンニュートラル総合推進事業",
-   "max_amount": null,
-   "rate": "",
-   "start": "2026-07-01T01:00:00.000Z",
-   "end": "2026-12-31T14:59:00.000Z",
-   "published": null,
-   "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZ2OMAX",
-   "note": "従業員数の制約なし",
-   "first_seen": "2026-10-17T00:56:12+09:00",
-   "checked": "2026-12-28T09:47:43+09:00"
-  },
-  {
-   "id": "jgrants:a0WJ200000CDWZ9MAP",
-   "source": "jgrants",
-   "level": "国",
-   "title": "令和７年度補正予算　商用車等の電動化促進事業",
-   "org": "",
-   "max_amount": 17500000000,
-   "rate": "",
-   "start": "2026-04-24T05:00:00.000Z",
-   "end": "2026-12-31T14:59:00.000Z",
-   "published": null,
-   "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP",
-   "note": "従業員数の制約なし",
-   "first_seen": "2026-10-17T00:56:12+09:00",
-   "checked": "2026-12-28T09:47:43+09:00"
-  },
-  {
-   "id": "jgrants:a0WJ200000CDY7KMAX",
-   "source": "jgrants",
-   "level": "国",
-   "title": "建築ＧＸ・ＤX推進事業（令和８年度）【代表事業者及び事業者の登録】",
-   "org": "住宅・建築物カーボンニュートラル総合推進事業",
-   "max_amount": null,
-   "rate": "",
-   "start": "2026-04-07T09:00:00.000Z",
-   "end": "2026-12-31T14:59:00.000Z",
-   "published": null,
-   "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY7KMAX",
-   "note": "従業員数の制約なし",
-   "first_seen": "2026-10-17T00:56:12+09:00",
-   "checked": "2026-12-28T09:47:43+09:00"
-  },
   {
    "id": "jgrants:a0WfQ000004CX4LUAW",
    "source": "jgrants",
